@@ -1,12 +1,12 @@
 # Predicting Learning Styles from Personality Traits using Fuzzy Support Vector Machines
 
-[View the analysis, plots and classification reports](Learning_Styles_Fuzzy_SVM_Complete.ipynb)
+[Explore the Research Methodology, Experimental Results, and Comparative Model Analysis](Learning_Styles_Fuzzy_SVM_Complete.ipynb)
 
-Can five personality scores predict a person's highest VARK questionnaire score? I explored this question using 227 questionnaire records and compared Fuzzy SVM with a conventional SVM, Random Forest, XGBoost, logistic regression and a voting classifier.
+This study investigates whether five personality traits can predict an individual’s dominant VARK learning preference. Using 227 questionnaire responses, I evaluated the performance of a Fuzzy Support Vector Machine (FSVM) and compared it with five classification models, including conventional SVM, Random Forest, XGBoost, Logistic Regression, and a Voting Classifier.
 
 ## My contribution
 
-I contributed to the exploratory analysis and machine learning experiments in the original research project. This repository presents my subsequent reanalysis of the classification task. I examined how class imbalance, feature selection and tied questionnaire scores affected the results.
+I was one of the initial contributors to this research project. My role involved exploratory data analysis, feature selection, machine learning model development, and comparative performance evaluation. This repository documents my contributions to the research, including the analysis of class imbalance and tied VARK scores and their impact on classification performance.
 
 ## Findings
 
@@ -29,7 +29,6 @@ Kinesthetic accounted for 146 of 227 records. Predicting Kinesthetic for everyon
 - I fitted the scaler and applied SMOTE within training folds. For Fuzzy SVM, each training observation received a weight based on its distance from its own class centre.
 - I also examined feature importance and fitted a separate decision tree to interpret the splits.
 
-These results concern questionnaire preferences. The study did not measure academic achievement or the effectiveness of teaching methods.
 
 ## Running the notebook
 
